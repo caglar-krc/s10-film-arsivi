@@ -1,3 +1,9 @@
+# PROJE HAKKINDA 
+
+React ve Redux kullanarak film arşivi uygulaması geliştirdim. Film ekleme, silme, favorilere ekleme ve favori listesini görüntüleme işlemlerini Redux store, action ve reducer yapılarıyla yönettim.
+
+
+
 # Film Arşivi
 
 Daha önce yapılmış bir film uygulaması artık güncellenirken sorunlar çıkarmaya başladı. Yönetilmesi çok zor oldu. Projenin kapsamı da gittikçe karmaşıklaşıyor. Bu yüzden bu projeye redux eklenecek.
